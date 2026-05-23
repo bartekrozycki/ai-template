@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true,
+		"git.autoRepositoryDetection": "subFolders",
+   		 "git.openRepositoryInParentFolders": "never",
+		"github.copilot.chat.localIndex.enabled": true,
+		"workbench.editor.showTabs": "multiple",
+		"workbench.tree.indent": 20,
+		"terminal.integrated.fontSize": 10,
+		"chat.tools.terminal.autoApprove": {
+			"git clone": true,
+			"mkdir": true,
+			"podman": true,
+			"./scripts/runtime/start-frontend-local-infra.sh": true
+		},
+		"chat.exploreAgent.defaultModel": "Claude Sonnet 4.6 (copilot)"
+	}
+}
